@@ -14,3 +14,16 @@ All users are able to create their own [hunt](https://github.com/KyleRAnderson/R
 | Manager | ❌ | ✅ | ✅ | ✅ | ✅ | |
 | Helper | ❌ | Only view non-sensitive data | Only view non-sensitive data | Can only submit winners. | ❌ | |
 | Viewer | ❌ | ❌ | Only non-sensitive data | ❌ | ❌| |
+
+
+# Matchmaking types
+## Between participants of equal value attributes
+In this type of matchmaking, participants with identical attributes are isolated into their own group for matchmaking and then placed against one another.
+
+**Example**: Given a participant with the attribute `grade`, which is an integer. There are participants with grades varying from 9-12. Participants will be split into groups, one for 9, one for 10, one for 11 and one for 12. They will then be matched with one another *within* those groups such that no participant with one grade will be placed against another participant of a different grade.
+
+## Between participants of unequal value attributes
+In this type of matchmaking, participants with a selected identical attribute are placed against participants with a different value for that attribute and not with participants with an equal value for that attribute.
+
+**Example**: Given a participant with the attribute `homeroom`, which is an integer. Participants each have one of the following values for homeroom: 901-912, 1001-1010, 1101-1109 and 1201-1216. 
+Participants from one homeroom (say 901) will be placed against participants from any other homeroom number (like 902, 1001, 1212).
