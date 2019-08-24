@@ -1,5 +1,6 @@
 # Participant Set
 Also called: **Roster**
+
 A grouping of hunts with a common database of participants. Participant information like the identifier and name are constant no matter what [hunt](https://github.com/KyleRAnderson/Reindeer-Hunt-Online/wiki/Definitions#reindeer-hunt-hunt) they are in, but information like their hunt status is unique to the hunt. Therefore, it makes sense to have a common database for participant data for students that are participating in multiple hunts.
 
 # Reindeer Hunt, "hunt"
